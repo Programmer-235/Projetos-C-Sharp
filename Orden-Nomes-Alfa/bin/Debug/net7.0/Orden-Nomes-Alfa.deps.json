@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v7.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v7.0": {
+      "Orden-Nomes-Alfa/1.0.0": {
+        "runtime": {
+          "Orden-Nomes-Alfa.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Orden-Nomes-Alfa/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
