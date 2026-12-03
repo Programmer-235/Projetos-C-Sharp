@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/bin/Debug/net7.0/Rolling-the-Die
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/bin/Debug/net7.0/Rolling-the-Die.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/bin/Debug/net7.0/Rolling-the-Die.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/bin/Debug/net7.0/Rolling-the-Die.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/bin/Debug/net7.0/Rolling-the-Die.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/Rolling-the-Die.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/Rolling-the-Die.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/Rolling-the-Die.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/Rolling-the-Die.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/Rolling-the-Die.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/refint/Rolling-the-Die.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/Rolling-the-Die.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/Rolling-the-Die.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Rolling-the-Die/obj/Debug/net7.0/ref/Rolling-the-Die.dll
