@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/bin/Debug/net7.0/Average-Calc-Program
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/bin/Debug/net7.0/Average-Calc-Program.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/bin/Debug/net7.0/Average-Calc-Program.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/bin/Debug/net7.0/Average-Calc-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/bin/Debug/net7.0/Average-Calc-Program.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/Average-Calc-Program.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/Average-Calc-Program.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/Average-Calc-Program.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/Average-Calc-Program.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/Average-Calc-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/refint/Average-Calc-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/Average-Calc-Program.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/Average-Calc-Program.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Average-Calc-Program/obj/Debug/net7.0/ref/Average-Calc-Program.dll
