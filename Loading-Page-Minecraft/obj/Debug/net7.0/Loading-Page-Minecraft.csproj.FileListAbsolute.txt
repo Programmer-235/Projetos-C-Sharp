@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/bin/Debug/net7.0/Loading-Page-Minecraft
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/bin/Debug/net7.0/Loading-Page-Minecraft.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/bin/Debug/net7.0/Loading-Page-Minecraft.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/bin/Debug/net7.0/Loading-Page-Minecraft.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/bin/Debug/net7.0/Loading-Page-Minecraft.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/Loading-Page-Minecraft.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/Loading-Page-Minecraft.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/Loading-Page-Minecraft.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/Loading-Page-Minecraft.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/Loading-Page-Minecraft.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/refint/Loading-Page-Minecraft.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/Loading-Page-Minecraft.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/Loading-Page-Minecraft.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Loading-Page-Minecraft/obj/Debug/net7.0/ref/Loading-Page-Minecraft.dll
