@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/bin/Debug/net7.0/Week-Day-Verificator
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/bin/Debug/net7.0/Week-Day-Verificator.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/bin/Debug/net7.0/Week-Day-Verificator.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/bin/Debug/net7.0/Week-Day-Verificator.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/bin/Debug/net7.0/Week-Day-Verificator.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/Week-Day-Verificator.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/Week-Day-Verificator.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/Week-Day-Verificator.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/Week-Day-Verificator.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/Week-Day-Verificator.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/refint/Week-Day-Verificator.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/Week-Day-Verificator.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/Week-Day-Verificator.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Week-Day-Verificator/obj/Debug/net7.0/ref/Week-Day-Verificator.dll
