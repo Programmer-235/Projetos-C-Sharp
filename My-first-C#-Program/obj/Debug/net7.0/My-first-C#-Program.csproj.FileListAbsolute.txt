@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/bin/Debug/net7.0/My-first-C#-Program
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/bin/Debug/net7.0/My-first-C#-Program.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/bin/Debug/net7.0/My-first-C#-Program.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/bin/Debug/net7.0/My-first-C#-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/bin/Debug/net7.0/My-first-C#-Program.pdb
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/My-first-C#-Program.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/My-first-C#-Program.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/My-first-C#-Program.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/My-first-C#-Program.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/My-first-C#-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/refint/My-first-C#-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/My-first-C#-Program.pdb
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/My-first-C#-Program.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/My-first-C#-Program/obj/Debug/net7.0/ref/My-first-C#-Program.dll
