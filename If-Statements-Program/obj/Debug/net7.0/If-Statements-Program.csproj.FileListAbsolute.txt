@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/bin/Debug/net7.0/If-Statements-Program
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/bin/Debug/net7.0/If-Statements-Program.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/bin/Debug/net7.0/If-Statements-Program.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/bin/Debug/net7.0/If-Statements-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/bin/Debug/net7.0/If-Statements-Program.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/If-Statements-Program.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/If-Statements-Program.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/If-Statements-Program.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/If-Statements-Program.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/If-Statements-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/refint/If-Statements-Program.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/If-Statements-Program.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/If-Statements-Program.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/If-Statements-Program/obj/Debug/net7.0/ref/If-Statements-Program.dll
