@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/bin/Debug/net8.0/Counting-Words
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/bin/Debug/net8.0/Counting-Words.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/bin/Debug/net8.0/Counting-Words.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/bin/Debug/net8.0/Counting-Words.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/bin/Debug/net8.0/Counting-Words.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/Counting-Words.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/Counting-Words.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/Counting-Words.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/Counting-Words.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/Counting-Words.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/refint/Counting-Words.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/Counting-Words.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/Counting-Words.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Counting-Words/obj/Debug/net8.0/ref/Counting-Words.dll
