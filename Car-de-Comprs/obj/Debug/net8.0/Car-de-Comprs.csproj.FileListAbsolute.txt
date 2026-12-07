@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/Car-de-Comprs.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/Car-de-Comprs.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/Car-de-Comprs.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/Car-de-Comprs.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/bin/Debug/net8.0/Car-de-Comprs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/bin/Debug/net8.0/Car-de-Comprs.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/bin/Debug/net8.0/Car-de-Comprs.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/bin/Debug/net8.0/Car-de-Comprs.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/bin/Debug/net8.0/Car-de-Comprs.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/Car-de-Comprs.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/refint/Car-de-Comprs.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/Car-de-Comprs.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/Car-de-Comprs.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Car-de-Comprs/obj/Debug/net8.0/ref/Car-de-Comprs.dll
