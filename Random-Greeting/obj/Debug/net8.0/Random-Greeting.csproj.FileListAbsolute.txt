@@ -1,0 +1,14 @@
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/bin/Debug/net8.0/Random-Greeting
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/bin/Debug/net8.0/Random-Greeting.deps.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/bin/Debug/net8.0/Random-Greeting.runtimeconfig.json
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/bin/Debug/net8.0/Random-Greeting.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/bin/Debug/net8.0/Random-Greeting.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/Random-Greeting.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/Random-Greeting.AssemblyInfoInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/Random-Greeting.AssemblyInfo.cs
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/Random-Greeting.csproj.CoreCompileInputs.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/Random-Greeting.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/refint/Random-Greeting.dll
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/Random-Greeting.pdb
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/Random-Greeting.genruntimeconfig.cache
+/Users/lukaszsalaterski/Documents/VsCode/Projetos-CSharp/Random-Greeting/obj/Debug/net8.0/ref/Random-Greeting.dll
