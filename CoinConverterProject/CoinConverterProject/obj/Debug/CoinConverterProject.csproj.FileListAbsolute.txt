@@ -1,0 +1,10 @@
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\bin\Debug\CoinConverterProject.exe.config
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\bin\Debug\CoinConverterProject.exe
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\bin\Debug\CoinConverterProject.pdb
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\obj\Debug\CoinConverterProject.csproj.AssemblyReference.cache
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\obj\Debug\CoinConverterProject.Form1.resources
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\obj\Debug\CoinConverterProject.Properties.Resources.resources
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\obj\Debug\CoinConverterProject.csproj.GenerateResource.cache
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\obj\Debug\CoinConverterProject.csproj.CoreCompileInputs.cache
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\obj\Debug\CoinConverterProject.exe
+C:\Users\escola\source\repos\CoinConverterProject\CoinConverterProject\obj\Debug\CoinConverterProject.pdb
